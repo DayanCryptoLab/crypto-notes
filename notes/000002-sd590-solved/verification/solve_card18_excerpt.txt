@@ -1,0 +1,13 @@
+== excerpt of the solving card's log: first 4 lines, last 7 lines (full log has 43956 lines)
+n=590 w=72 b=3 a=20 lam=14 J=12: A=645114 B=657518, L=404523, LTC=672320, tables 2^21 and 2^20; blocks=128; device memory 3.55 GB
+model: expected solutions per round (lower bound) 7.9631e-11 -> one solve per 2^33.55 rounds; a fixed solution is found in a round with probability 6.2635e-16
+seed 1871333658385351576 (0x19f8500c2c4a8398), from 1797142691763540947-315-a6198cd4e545-18
+  t=    5.3s rounds=7680 (1443/s) rank failures=0 aborts=0 invalid answers 0
+...
+  t=236543.1s rounds=336319404 (1422/s) rank failures=0 aborts=0 invalid answers 0
+  t=236548.5s rounds=336327084 (1422/s) rank failures=0 aborts=0 invalid answers 0
+  t=236553.9s rounds=336334764 (1422/s) rank failures=0 aborts=0 invalid answers 0
+rounds 336336298 (attempted 336336298, rank failures 0, aborts 0, invalid answers 0), 236555.0 s
+answer: weight 72, syndrome check OK
+written to /work/out/answer_SD_590_0_1871333658385351576.txt
+  t=236555.0s rounds=336336298 (1422/s) rank failures=0 aborts=0 invalid answers 0

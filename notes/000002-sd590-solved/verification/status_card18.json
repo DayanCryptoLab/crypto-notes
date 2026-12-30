@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-16 00:00:46",
+ "elapsed_s": 236554.95324373245,
+ "rounds": 336336298,
+ "attempted": 336336298,
+ "rounds_per_s": 1421.8104224326203,
+ "expected_rounds": 12558000695.669424,
+ "expected_s": 8832401.632127259,
+ "rank_failures": 0,
+ "aborts": 0,
+ "invalid_answers": 0,
+ "seed": 1871333658385351576,
+ "params": [
+  3,
+  20,
+  14,
+  12
+ ],
+ "blocks": 128,
+ "done": true,
+ "found": true
+}

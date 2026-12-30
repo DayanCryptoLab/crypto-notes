@@ -1,0 +1,158 @@
+Lean (version 4.37.0-rc2, arm64-apple-darwin24.6.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
+Lake version 5.0.0-src+97c12b4 (Lean version 4.37.0-rc2)
+PASS  71 library modules imported by QMC.lean, no prohibited tokens in their sources
+Pinned mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc
+Build completed successfully (6559 jobs).
+PASS QMC.Dedekind  (4 declarations, 1 theorem declarations)
+PASS QMC.Grid  (40 declarations, 40 theorem declarations)
+PASS QMC.Correlation  (47 declarations, 39 theorem declarations)
+PASS QMC.StarBasic  (6 declarations, 2 theorem declarations)
+PASS QMC.Kernel  (13 declarations, 13 theorem declarations)
+PASS QMC.Expansion  (37 declarations, 26 theorem declarations)
+PASS QMC.Cross  (22 declarations, 22 theorem declarations)
+PASS QMC.StarIntegral  (44 declarations, 31 theorem declarations)
+PASS QMC.Star  (22 declarations, 20 theorem declarations)
+PASS QMC.PeriodicIntegral  (35 declarations, 27 theorem declarations)
+PASS QMC.Markov  (48 declarations, 34 theorem declarations)
+PASS QMC.Separation  (34 declarations, 33 theorem declarations)
+PASS QMC.Reciprocity  (40 declarations, 35 theorem declarations)
+PASS QMC.Drift  (23 declarations, 20 theorem declarations)
+PASS QMC.PeriodicCF  (44 declarations, 33 theorem declarations)
+PASS QMC.PeriodicMajorant  (32 declarations, 22 theorem declarations)
+PASS QMC.PeriodicUpper  (17 declarations, 17 theorem declarations)
+PASS QMC.Periodic  (10 declarations, 10 theorem declarations)
+PASS QMC.PeriodicOrder  (16 declarations, 13 theorem declarations)
+PASS QMC.PeriodicDigits  (8 declarations, 8 theorem declarations)
+PASS QMC.PeriodicWave  (20 declarations, 19 theorem declarations)
+PASS QMC.PeriodicBridge  (25 declarations, 21 theorem declarations)
+PASS QMC.Tree  (23 declarations, 20 theorem declarations)
+PASS QMC.Alternating  (33 declarations, 25 theorem declarations)
+PASS QMC.Analytic  (37 declarations, 27 theorem declarations)
+PASS QMC.Anchored  (61 declarations, 46 theorem declarations)
+PASS QMC.Metallic  (37 declarations, 28 theorem declarations)
+PASS QMC.MetalLimit  (36 declarations, 36 theorem declarations)
+PASS QMC.Binet  (5 declarations, 4 theorem declarations)
+PASS QMC.Branches  (60 declarations, 43 theorem declarations)
+PASS QMC.Reversal  (134 declarations, 112 theorem declarations)
+PASS QMC.Centers  (48 declarations, 41 theorem declarations)
+PASS QMC.CesaroBasic  (33 declarations, 21 theorem declarations)
+PASS QMC.CesaroTail  (16 declarations, 14 theorem declarations)
+PASS QMC.Cesaro  (25 declarations, 23 theorem declarations)
+PASS QMC.Circumcenter  (38 declarations, 29 theorem declarations)
+PASS QMC.Continuant  (6 declarations, 6 theorem declarations)
+PASS QMC.Geometry  (38 declarations, 30 theorem declarations)
+PASS QMC.ReducedBasis  (35 declarations, 25 theorem declarations)
+PASS QMC.Covering  (34 declarations, 30 theorem declarations)
+PASS QMC.Criterion  (40 declarations, 17 theorem declarations)
+PASS QMC.DigitCriterion  (12 declarations, 10 theorem declarations)
+PASS QMC.Quadrature  (65 declarations, 46 theorem declarations)
+PASS QMC.Window  (17 declarations, 14 theorem declarations)
+PASS QMC.WindowLattice  (28 declarations, 25 theorem declarations)
+PASS QMC.WindowRemainder  (16 declarations, 15 theorem declarations)
+PASS QMC.WindowWord  (35 declarations, 31 theorem declarations)
+PASS QMC.WindowExchange  (15 declarations, 13 theorem declarations)
+PASS QMC.PeriodicLimit  (21 declarations, 18 theorem declarations)
+PASS QMC.Signs  (14 declarations, 12 theorem declarations)
+PASS QMC.DiscrepancyLimit  (24 declarations, 18 theorem declarations)
+PASS QMC.Exchange  (4 declarations, 4 theorem declarations)
+PASS QMC.Exponent  (13 declarations, 10 theorem declarations)
+PASS QMC.Growth  (10 declarations, 8 theorem declarations)
+PASS QMC.Introduction  (15 declarations, 13 theorem declarations)
+PASS QMC.MetalGeo  (25 declarations, 24 theorem declarations)
+PASS QMC.MetalMesh  (43 declarations, 35 theorem declarations)
+PASS QMC.Middle  (15 declarations, 14 theorem declarations)
+PASS QMC.UniversalRate  (5 declarations, 4 theorem declarations)
+PASS QMC.Pareto  (30 declarations, 25 theorem declarations)
+PASS QMC.QuasiUniform  (10 declarations, 10 theorem declarations)
+PASS QMC.MinFormula  (40 declarations, 40 theorem declarations)
+PASS QMC.Normalization  (15 declarations, 15 theorem declarations)
+PASS QMC.Obstruction  (41 declarations, 37 theorem declarations)
+PASS QMC.Parity  (55 declarations, 52 theorem declarations)
+PASS QMC.SpineDigits  (43 declarations, 33 theorem declarations)
+PASS QMC.OddFamilies  (11 declarations, 11 theorem declarations)
+PASS QMC.WindowComparison  (21 declarations, 16 theorem declarations)
+PASS QMC.PeriodicAltLimit  (3 declarations, 3 theorem declarations)
+PASS QMC.Sine  (17 declarations, 15 theorem declarations)
+PASS QMC.WindowConstants  (19 declarations, 16 theorem declarations)
+PASS QMC  (0 declarations, 0 theorem declarations)
+PASS  71 modules, 2008 declarations, 1650 theorem declarations
+Transitive axiom union  [propext, Classical.choice, Quot.sound]
+PASS  279 distinct named definitions and results in the manuscript
+PASS  all manuscript declarations elaborate
+PASS  323 reduced grids with 2 <= N <= 32, exact ordinary and reflected integrals
+PASS  882 labeled paths for 3 <= k <= 9, depths 1 through 6
+words, grids, upper equalities, abs-coordinate length ties, non-golden common witnesses = [780, 779, 107, 83, 776]
+replaying QMC
+replaying QMC.Drift
+replaying QMC.Middle
+replaying QMC.Correlation
+replaying QMC.WindowLattice
+replaying QMC.Analytic
+replaying QMC.WindowExchange
+replaying QMC.Geometry
+replaying QMC.Cross
+replaying QMC.Parity
+replaying QMC.PeriodicAltLimit
+replaying QMC.MetalGeo
+replaying QMC.UniversalRate
+replaying QMC.DigitCriterion
+replaying QMC.Alternating
+replaying QMC.CesaroBasic
+replaying QMC.Exponent
+replaying QMC.Kernel
+replaying QMC.CesaroTail
+replaying QMC.Cesaro
+replaying QMC.Obstruction
+replaying QMC.PeriodicWave
+replaying QMC.Reciprocity
+replaying QMC.Branches
+replaying QMC.Continuant
+replaying QMC.Pareto
+replaying QMC.PeriodicIntegral
+replaying QMC.WindowComparison
+replaying QMC.OddFamilies
+replaying QMC.StarBasic
+replaying QMC.PeriodicOrder
+replaying QMC.Dedekind
+replaying QMC.MetalMesh
+replaying QMC.DiscrepancyLimit
+replaying QMC.WindowWord
+replaying QMC.PeriodicUpper
+replaying QMC.StarIntegral
+replaying QMC.PeriodicLimit
+replaying QMC.Tree
+replaying QMC.MetalLimit
+replaying QMC.WindowRemainder
+replaying QMC.PeriodicCF
+replaying QMC.Separation
+replaying QMC.QuasiUniform
+replaying QMC.Grid
+replaying QMC.Criterion
+replaying QMC.Growth
+replaying QMC.Sine
+replaying QMC.Covering
+replaying QMC.Markov
+replaying QMC.Expansion
+replaying QMC.Anchored
+replaying QMC.Normalization
+replaying QMC.Metallic
+replaying QMC.Window
+replaying QMC.Circumcenter
+replaying QMC.PeriodicBridge
+replaying QMC.ReducedBasis
+replaying QMC.PeriodicDigits
+replaying QMC.Exchange
+replaying QMC.Star
+replaying QMC.MinFormula
+replaying QMC.Quadrature
+replaying QMC.Introduction
+replaying QMC.Reversal
+replaying QMC.PeriodicMajorant
+replaying QMC.WindowConstants
+replaying QMC.SpineDigits
+replaying QMC.Periodic
+replaying QMC.Binet
+replaying QMC.Centers
+replaying QMC.Signs
+PASS  Lean kernel replay of QMC and all QMC submodules
+PASS  verification completed

@@ -1,0 +1,27 @@
+device: NVIDIA GeForce RTX 4090 Laptop GPU, 76 stream processors; kernel: sorted buckets
+A  round vs reference: n40 w6 b2 a3 l5 J4    PASS  3 rounds, collisions 166982, passing 1342, |T1| 2001 (joins by sorted buckets)
+A  round vs reference: n40 w6 b1 a2 l4 J2    PASS  3 rounds, collisions 480, passing 11, |T1| 102 (joins by sorted buckets)
+A  round vs reference: n40 w6 b2 a4 l8 J6    PASS  3 rounds, collisions 11155, passing 175, |T1| 1166 (joins by sorted buckets)
+A  round vs reference: n40 w6 b3 a6 l10 J3   PASS  3 rounds, collisions 45914, passing 1031, |T1| 6666 (joins by sorted buckets)
+A  round vs reference: n64 w8 b2 a5 l8 J4    PASS  3 rounds, collisions 49245, passing 195, |T1| 3078 (joins by sorted buckets)
+A  round vs reference: n64 w8 b3 a8 l12 J3   PASS  3 rounds, collisions 111674, passing 104, |T1| 21256 (joins by sorted buckets)
+A  round vs reference: n96 w10 b2 a8 l10 J4  PASS  3 rounds, collisions 5181, passing 2, |T1| 1990 (joins by sorted buckets)
+A  round vs reference: n96 w10 b3 a10 l16 J4 PASS  3 rounds, collisions 50202, passing 504, |T1| 49338 (joins by sorted buckets)
+B  elimination self-check n=40               PASS  11000456 rounds, 0 words wrong, 0 rank failures
+B  elimination self-check n=128              PASS  4594555 rounds, 0 words wrong, 0 rank failures
+B  elimination self-check n=294              PASS  1232080 rounds, 0 words wrong, 0 rank failures
+B  elimination self-check n=590              PASS  272163 rounds, 0 words wrong, 0 rank failures
+C  solve planted instances: n40 w6           PASS  3 solves, 3 valid, 0 identical to the planted error, rounds used [76, 76, 76], model 1/p_lo = 2^inf, 1/(fixed-solution rate) = 2^0.3, 0.0 s
+C  solve planted instances: n64 w8           PASS  3 solves, 3 valid, 1 identical to the planted error, rounds used [76, 76, 76], model 1/p_lo = 2^2.8, 1/(fixed-solution rate) = 2^1.3, 0.0 s
+C  solve planted instances: n96 w10          PASS  2 solves, 2 valid, 2 identical to the planted error, rounds used [76, 76], model 1/p_lo = 2^5.9, 1/(fixed-solution rate) = 2^1.5, 0.0 s
+D  statistics: n40 w6 b2 a3 l5 J4            PASS  rounds 162945; rounds with a solution 9.997e-01 (model lower bound 0.000e+00, ratio nan); distinct solutions per round 4.800e+00 (lower bound 3.535e+00, ratio 1.36); planted error found in 7.943e-01 of rounds (model 7.936e-01, ratio 1.00), 108.850 hits with multiplicity per such round; reported 19456, 19456 valid, 3207 the planted error; failed Q checks 0, rounds with a full solution table 0
+D  statistics: n40 w6 b2 a4 l8 J6            PASS  rounds 420904; rounds with a solution 9.896e-01 (model lower bound 0.000e+00, ratio nan); distinct solutions per round 3.453e+00 (lower bound 2.677e+00, ratio 1.29); planted error found in 5.545e-01 of rounds (model 5.889e-01, ratio 0.94), 41.873 hits with multiplicity per such round; reported 19456, 19456 valid, 3073 the planted error; failed Q checks 0, rounds with a full solution table 0
+D  statistics: n64 w8 b2 a6 l9 J4            PASS  rounds 761154; rounds with a solution 5.023e-01 (model lower bound 1.449e-01, ratio 3.47); distinct solutions per round 5.023e-01 (lower bound 5.221e-01, ratio 0.96); planted error found in 5.023e-01 of rounds (model 4.169e-01, ratio 1.20), 11.650 hits with multiplicity per such round; reported 15644, 15644 valid, 15644 the planted error; failed Q checks 0, rounds with a full solution table 0
+D  statistics: n64 w8 b3 a10 l14 J3          PASS  rounds 742861; rounds with a solution 2.437e-01 (model lower bound 2.206e-01, ratio 1.10); distinct solutions per round 2.437e-01 (lower bound 2.888e-01, ratio 0.84); planted error found in 2.437e-01 of rounds (model 2.303e-01, ratio 1.06), 28.831 hits with multiplicity per such round; reported 7958, 7958 valid, 7958 the planted error; failed Q checks 0, rounds with a full solution table 0
+E  forced rounds: n40 w6 b2                  PASS  380 prescribed rounds, planted error found in 380; 167.7 target hits per round (expected about 164.2: 67 of 528 ordered representations pass alpha, 2.46 projections capture each); reported 300, 300 valid, 78 the planted error
+E  forced rounds: n64 w8 b3                  PASS  380 prescribed rounds, planted error found in 380; 100.3 target hits per round (expected about 71.3: 48 of 12100 ordered representations pass alpha, 1.48 projections capture each); reported 142, 142 valid, 84 the planted error
+E  forced rounds: n96 w10 b3                 PASS  380 prescribed rounds, planted error found in 380; 47.3 target hits per round (expected about 35.4: 27 of 26896 ordered representations pass alpha, 1.30 projections capture each); reported 76, 76 valid, 76 the planted error
+F  full-size forced rounds: p295_72.txt      PASS  n=590 w=72, (b,a,lam,J)=(3,20,14,12), 76 blocks, device memory 2.11 GB; 1520 prescribed rounds in 4.4 s, planted error found in 1520; 2.44 target hits per round; reported 76, 76 valid, 76 the planted error; failed Q checks 0
+G  full-size rounds: SD_590_0                PASS  n=590 w=72, (b,a,lam,J)=(3,20,14,12), 76 blocks, device memory 2.11 GB; 8208 rounds in 20.4 s = 403 rounds/s per card; rank failures 0, aborts 0, failed Q checks 0; |T1| 404525 per round (model 404523), collisions per round 119855271 (model 119852676); solutions passing all checks 0, reported 0, 0 valid; model: one solve per 2^33.55 rounds; 186556 us per round per block (elimination 1%, lists 12%, projections 0%); modelled 2^26.99 bit operations per round
+SUMMARY: 24 checks, 0 failed 
+RESULT: PASS

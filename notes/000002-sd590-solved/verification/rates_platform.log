@@ -1,0 +1,60 @@
+== 3 21 16 24
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5872, 'const_size_bytes': 0, 'local_size_bytes': 608, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 256, CAP 1024); rounds 20138 in 10.0 s = 2014 rounds/s per card; 160644288 block-cycles per round per block
+   elimination 1492629, preparation 21981, level-1 counting 4962393, level-1 join 19216074; projection parts pb[13] 78953291, pb[14] 34716857, pb[15] 54356355
+   aborts 0 per round, rank failures 0, failed Q checks 7.9e+07, |T1| 206151, collisions 15563191 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 206151
+== 3 20 14 12
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5856, 'const_size_bytes': 0, 'local_size_bytes': 576, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 512, CAP 1024); rounds 14782 in 10.0 s = 1478 rounds/s per card; 219114935 block-cycles per round per block
+   elimination 1307022, preparation 15070, level-1 counting 4297196, level-1 join 17902788; projection parts pb[13] 62114718, pb[14] 26688663, pb[15] 131958686
+   aborts 0 per round, rank failures 0, failed Q checks 6.21e+07, |T1| 404524, collisions 119853256 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 404524
+== 3 19 15 8
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5856, 'const_size_bytes': 0, 'local_size_bytes': 592, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 1024, CAP 1024); rounds 11003 in 10.0 s = 1100 rounds/s per card; 294862738 block-cycles per round per block
+   elimination 1364318, preparation 15906, level-1 counting 4634004, level-1 join 20068511; projection parts pb[13] 87317404, pb[14] 38846863, pb[15] 179096488
+   aborts 0 per round, rank failures 0, failed Q checks 8.73e+07, |T1| 793785, collisions 153832815 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 793785
+== 3 18 16 12
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5840, 'const_size_bytes': 0, 'local_size_bytes': 576, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 2048, CAP 1024); rounds 3988 in 10.0 s = 399 rounds/s per card; 818747370 block-cycles per round per block
+   elimination 1347171, preparation 18652, level-1 counting 5762336, level-1 join 22444507; projection parts pb[13] 275723865, pb[14] 121232445, pb[15] 507522315
+   aborts 0 per round, rank failures 0, failed Q checks 2.76e+08, |T1| 1557448, collisions 444142603 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 1557448
+== 3 20 14 8
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5856, 'const_size_bytes': 0, 'local_size_bytes': 576, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 512, CAP 1024); rounds 20992 in 10.0 s = 2099 rounds/s per card; 154153377 block-cycles per round per block
+   elimination 1309848, preparation 14778, level-1 counting 4190452, level-1 join 17990800; projection parts pb[13] 41647672, pb[14] 17835649, pb[15] 87959469
+   aborts 0 per round, rank failures 0, failed Q checks 4.16e+07, |T1| 404526, collisions 79901416 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 404526
+== 3 18 16 8
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5840, 'const_size_bytes': 0, 'local_size_bytes': 576, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 2048, CAP 1024); rounds 5868 in 10.0 s = 587 rounds/s per card; 556121337 block-cycles per round per block
+   elimination 1334147, preparation 18346, level-1 counting 5093976, level-1 join 22438072; projection parts pb[13] 185069114, pb[14] 81278618, pb[15] 338187200
+   aborts 0 per round, rank failures 0, failed Q checks 1.85e+08, |T1| 1557441, collisions 296095119 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 1557441
+== 3 19 15 12
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5856, 'const_size_bytes': 0, 'local_size_bytes': 592, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 1024, CAP 1024); rounds 7590 in 10.0 s = 759 rounds/s per card; 428485482 block-cycles per round per block
+   elimination 1372536, preparation 15937, level-1 counting 4953988, level-1 join 19901282; projection parts pb[13] 130090785, pb[14] 58219746, pb[15] 268634265
+   aborts 0 per round, rank failures 0, failed Q checks 1.3e+08, |T1| 793796, collisions 230751701 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 793796
+== 3 20 14 16
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5856, 'const_size_bytes': 0, 'local_size_bytes': 576, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 512, CAP 1024); rounds 11428 in 10.0 s = 1143 rounds/s per card; 283728404 block-cycles per round per block
+   elimination 1305236, preparation 15062, level-1 counting 4440559, level-1 join 17697266; projection parts pb[13] 82263719, pb[14] 35558171, pb[15] 175979374
+   aborts 0 per round, rank failures 0, failed Q checks 8.23e+07, |T1| 404524, collisions 159804252 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 404524
+== 3 20 17 6
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5872, 'const_size_bytes': 0, 'local_size_bytes': 576, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 512, CAP 1024); rounds 34344 in 10.0 s = 3434 rounds/s per card; 94076486 block-cycles per round per block
+   elimination 1455689, preparation 18731, level-1 counting 4809753, level-1 join 22040943; projection parts pb[13] 39106108, pb[14] 16450004, pb[15] 25910832
+   aborts 0 per round, rank failures 0, failed Q checks 3.91e+07, |T1| 404523, collisions 7490788 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 404523
+== 3 21 16 24
+attributes: {'max_threads_per_block': 1024, 'shared_size_bytes': 5872, 'const_size_bytes': 0, 'local_size_bytes': 608, 'num_regs': 64, 'ptx_version': 89, 'binary_version': 89, 'cache_mode_ca': 0, 'max_dynamic_shared_size_bytes': 92192, 'preferred_shared_memory_carveout': -1}
+blocks 128 (REG2 256, CAP 1024); rounds 20251 in 10.0 s = 2025 rounds/s per card; 159694586 block-cycles per round per block
+   elimination 1507072, preparation 21112, level-1 counting 5063753, level-1 join 18918328; projection parts pb[13] 78217428, pb[14] 34636127, pb[15] 54335401
+   aborts 0 per round, rank failures 0, failed Q checks 7.82e+07, |T1| 206150, collisions 15563195 per round
+   thread 0 per region: its probe work pb[6] 0, its wait at the barrier pb[7] 0, from that barrier to the next first barrier pb[8] 0, to its histogram start pb[10] 206150

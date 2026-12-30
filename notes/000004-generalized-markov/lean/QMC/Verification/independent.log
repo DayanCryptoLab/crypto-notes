@@ -1,0 +1,5 @@
+PASS signed drift, digits and both branches: 42966 labeled paths, depth 1..10, k in {3..20,25,50,100}. Largest modulus in bits: 950
+PASS independent solution enumeration and tree agree: 101 nonroot (k,x,y,N) with N <= 10000 over these parameters.
+PASS exact lattice minima and reversal: 19947 reduced grids, 39894 finite words including all alternative endings in 1.
+PASS cell integrals, first moments, parity, reciprocity and reflection: 19947 reduced grids, 2 <= N <= 256, including 6717 even moduli (counting generators).
+PASS four-endpoint integration of wrapped rectangles: 711 reduced grids, 2 <= N <= 48.
